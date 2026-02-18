@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eee;
+    padding: 20px;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    border: 1px solid #ccc;
+}
+
+h1 {
+    background: #333;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.input-section {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+#todoInput {
+    width: 70%;
+    padding: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+#addBtn {
+    width: 28%;
+    padding: 6px;
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#addBtn:hover {
+    background: #555;
+}
+
+#todoList {
+    list-style: none;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+.todo-item {
+    padding: 10px 15px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.todo-item:hover {
+    background: #f9f9f9;
+}
+
+.todo-checkbox {
+    width: 15px;
+    height: 15px;
+}
+
+.todo-text {
+    flex: 1;
+    font-size: 14px;
+}
+
+.todo-item.completed .todo-text {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.delete-btn {
+    padding: 3px 8px;
+    background: white;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.delete-btn:hover {
+    background: #c00;
+    color: white;
+    border-color: #c00;
+}
+
+#emptyState {
+    padding: 30px;
+    text-align: center;
+    color: #999;
+    display: none;
+}
+
+#emptyState.active {
+    display: block;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 0;
+    }
+    .container {
+        border: none;
+    }
+}
